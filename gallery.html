@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Filterable Gallery</title>
 <style>
-:root{--bg:#e8eef3;--card:#fff;--ink:#0f1c2e;--muted:#4b5b70;--line:#c5d1dc;--accent:#0e7490;--accent-ink:#fff;--tag:#dbe8ef}
+:root{--bg:lab(66.16% -26.78 -12.34);--card:#2e9e53;--ink:#0f1c2e;--muted:#4b5b70;--line:#c5d1dc;--accent:#0e7490;--accent-ink:#fff;--tag:#dbe8ef}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b1522;--card:#122136;--ink:#e6f0f8;--muted:#9fb3c8;--line:#26384f;--accent:#38c6e8;--accent-ink:#06202b;--tag:#1a3048}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.55}
@@ -16,7 +16,7 @@ h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin:0 0 10px;letter-spac
 .item{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;animation:pop .45s ease-out}
 .item[hidden]{display:none}
 
-/* Moving pictures: change 10s to make them faster or slower, 1.1 to zoom more or less */
+
 .item img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;animation:drift 10s ease-in-out infinite alternate;transition:transform .4s}
 .item:nth-child(2) img{animation-delay:-5s}
 .item:hover img{animation-play-state:paused;transform:scale(1.12)}
@@ -39,7 +39,7 @@ h2{font-size:1.3rem;margin:0 0 6px}
 <body>
 <main>
 
-<!-- FILL IN 1: your page title and the sentence under it -->
+
 <h1>digital gallery</h1>
 <p class="lead"></p>
 <button class="clear" id="clear" hidden>Show all images</button>
@@ -79,7 +79,32 @@ h2{font-size:1.3rem;margin:0 0 6px}
     </figcaption>
   </figure>
 
-  
+  <!-- ===== PICTURE 3 ===== -->
+  <!-- FILL IN 6: same five spots again for the second picture -->
+  <figure class="item" data-category="ai art">
+    <img src="CreativeTechGuide/images/Tech and Creativity.png" alt="">
+    <figcaption class="body">
+      <h2>Tech and Creativity</h2>
+      <p></p>
+      <div class="tags">
+        <button data-filter="ai">Creativity</button>
+    
+      </div>
+    </figcaption>
+  </figure>
+<!-- ===== PICTURE 4 ===== -->
+  <!-- FILL IN 6: same five spots again for the second picture -->
+  <figure class="item" data-category="ai art">
+    <img src="CreativeTechGuide/images/Tech and entrepreneurship.png" alt="">
+    <figcaption class="body">
+      <h2>Entreprenship and Creativity</h2>
+      <p></p>
+      <div class="tags">
+        <button data-filter="ai">Entreprenship</button>
+        
+      </div>
+    </figcaption>
+  </figure>
 
 </div>
 </main>
