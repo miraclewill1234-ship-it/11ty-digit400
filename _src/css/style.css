@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body { background-color:gray;
 
 }
@@ -55,3 +56,23 @@ main {
 h1 {
   color: #e0508a;              /* deeper pink headings */
 }
+=======
+body { background-color: bisque;
+
+}
+
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+
+}
+
+h2{ color: black;
+
+}
+
+h3 { color: antiquewhite;
+
+}
+
+>>>>>>> 20dcb649ad1828e1552fa4cd09b95b03fbc980f1
