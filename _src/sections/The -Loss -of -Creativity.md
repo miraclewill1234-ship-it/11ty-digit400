@@ -1,6 +1,7 @@
 ---
 title : The Loss of Creativity
 order: 3
+layout: base.njk
 image: 
 image_alt: 
 ---

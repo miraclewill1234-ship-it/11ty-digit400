@@ -1,6 +1,7 @@
 ---
 title : Will AI Take Over?
 order: 4
+layout: base.njk
 image: 
 image_alt: 
 ---
