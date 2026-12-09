@@ -1,6 +1,5 @@
 ---
 title: How AI Is Changing Creativity
-order:1
 layout: base.njk
 ---
 
