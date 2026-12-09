@@ -1,32 +1,39 @@
+
 body { background-color:gray;
 
 }
 
 h1{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    color: whitesmoke;
+    color: black;
 
 }
 
-h2{ color:whitesmoke;
+h2{ color:blue;
 
 }
 
-h3 { color: antiquewhite;
+h3 { color: yellow;
 
 }
 
+
+:root {
+  --black: #0d0d0f;
+  --blue: #2563eb;
+  --yellow: #facc15;
+}
 
 body {
   margin: 0;
-  background-color: #f2f2f2;   /* light grey page */
-  color: #444;
-  font-family: Arial, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f5f7fb;
 }
 
 nav {
-  background-color: #4a4a4a;   /* dark grey bar */
-  border-bottom: 4px solid #ff8fb8;  /* pink accent line */
+  background: var(--black);
+  border-bottom: 3px solid var(--blue);
+  padding: 0 1.5rem;
 }
 
 nav ul {
@@ -34,24 +41,25 @@ nav ul {
   margin: 0;
   padding: 0;
   display: flex;
+  gap: 0.5rem;
 }
 
 nav a {
   display: block;
-  padding: 14px 20px;
-  color: #ffd6e6;              /* soft pink text */
+  padding: 1rem 1.25rem;
+  color: #fff;
   text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -3px; /* line up with the nav border */
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
 }
 
 nav a:hover {
-  background-color: #ff8fb8;   /* pink highlight on hover */
-  color: #333;
+  color: var(--yellow);
+  border-bottom-color: var(--yellow);
+  background: rgba(37, 99, 235, 0.15);
 }
 
-main {
-  padding: 20px;
-}
 
-h1 {
-  color: #e0508a;              /* deeper pink headings */
-}
