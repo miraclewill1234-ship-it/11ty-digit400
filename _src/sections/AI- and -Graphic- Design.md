@@ -1,6 +1,7 @@
 ---
 title : AI and Graphic Design 
 order: 2
+layout: base.njk
 image: 
 image_alt: GD 100 project
 ---
