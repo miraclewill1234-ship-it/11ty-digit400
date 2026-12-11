@@ -53,3 +53,9 @@ How can people use artificial intelligence to improve creativity without replaci
 </footer>
 
 [![AI Assisted](https://www.aihonestybadge.com/badges/ai-assisted-small.svg)](https://www.aihonestybadge.com)
+
+
+<a href="https://www.zotero.org/groups/6650824/ai__creativity" target="_blank" rel="noopener">
+  <img src="https://cdn.simpleicons.org/zotero/CC2936" alt="Zotero" height="24" style="vertical-align:middle">
+  AI &amp; Creativity on Zotero
+</a>
