@@ -1,0 +1,83 @@
+/* ===== Gallery layout ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ===== Cards ===== */
+.gallery figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  animation: fadeUp 0.7s ease backwards, float 6s ease-in-out infinite;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Staggered entrance (first number) and float start (second number) */
+.gallery figure:nth-child(1) { animation-delay: 0.05s, 0.8s; }
+.gallery figure:nth-child(2) { animation-delay: 0.20s, 1.0s; }
+.gallery figure:nth-child(3) { animation-delay: 0.35s, 1.2s; }
+.gallery figure:nth-child(4) { animation-delay: 0.50s, 1.4s; }
+.gallery figure:nth-child(5) { animation-delay: 0.65s, 1.6s; }
+.gallery figure:nth-child(6) { animation-delay: 0.80s, 1.8s; }
+
+/* ===== Images ===== */
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+/* ===== Captions ===== */
+.gallery figcaption {
+  padding: 14px 16px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  border-top: 4px solid transparent;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Purple for AI work, green for your work */
+.gallery .ai figcaption   { border-top-color: #7c4dff; color: #4a2fb3; }
+.gallery .mine figcaption { border-top-color: #00b894; color: #007a63; }
+
+/* ===== Hover effects ===== */
+.gallery figure:hover {
+  animation-play-state: paused;
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22);
+}
+
+.gallery figure:hover img {
+  transform: scale(1.1);
+  filter: saturate(1.15);
+}
+
+.gallery .ai:hover figcaption   { background: #7c4dff; color: #fff; }
+.gallery .mine:hover figcaption { background: #00b894; color: #fff; }
+
+/* ===== Animations ===== */
+@keyframes fadeUp {
+  from { opacity: 0; translate: 0 30px; }
+  to   { opacity: 1; translate: 0 0; }
+}
+
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: 0 -8px; }
+}
+
+/* ===== Accessibility: turn off motion if the visitor prefers it ===== */
+@media (prefers-reduced-motion: reduce) {
+  .gallery figure { animation: none; }
+}
