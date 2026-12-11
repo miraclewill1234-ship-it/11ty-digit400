@@ -30,29 +30,4 @@ The big picture
 
 
 
-<div class="gallery">
-<figure class="ai">
-<img src="/CreativeTechGuide/images/AI-art%20(2).png" alt="AI-generated artwork">
-<figcaption>What AI created</figcaption>
-</figure>
-<figure class="mine">
-<img src="/CreativeTechGuide/images/COMM421W.PNG" alt="My COMM 421W project">
-<figcaption>What I created</figcaption>
-</figure>
-<figure class="mine">
-<img src="/CreativeTechGuide/images/ClubflyerBiblestudy.png" alt="My Bible study club flyer">
-<figcaption>What I created</figcaption>
-</figure>
-<figure class="ai">
-<img src="/CreativeTechGuide/images/AI-art%20(4).png" alt="AI-generated artwork">
-<figcaption>What AI created</figcaption>
-</figure>
-<figure class="ai">
-<img src="/CreativeTechGuide/images/AI-Art.png" alt="AI-generated artwork">
-<figcaption>What AI created</figcaption>
-</figure>
-<figure class="mine">
-<img src="/CreativeTechGuide/images/IST130zineproject.png" alt="My IST 130 zine project">
-<figcaption>What I created</figcaption>
-</figure>
-</div>
+

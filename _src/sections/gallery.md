@@ -7,13 +7,13 @@ image_alt:
 ---
 
 <figure>
-<img src="/_src/CreativeTechGuide/images/AIWORKS.jpg" alt="AI work"/>
-<figcaption>What i created </figcaption>
+<img src="CreativeTechGuide/images/AIWORKS.jpg" alt="AI work"/>
+<figcaption>What AI created </figcaption>
 </figure>
 
 
 <figure>
-<img src="/_src/CreativeTechGuide/images/MYWORK.jpg" alt="MY work"/>
+<img src="CreativeTechGuide/images/MYWORK.jpg" alt="MY work"/>
 <figcaption>What i created </figcaption>
 </figure>
 

@@ -64,4 +64,65 @@ nav a:hover {
 
 
 
+figure {
+  margin: 2rem auto;
+  max-width: 500px;
+  text-align: center;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+figure img:hover {
+  transform: scale(1.05);
+}
+
+figcaption {
+  margin-top: 0.75rem;
+  font-style: italic;
+  color: #555;
+}
+
+figure img {
+  animation: sway 3s ease-in-out infinite alternate;
+}
+
+@keyframes sway {
+  from { transform: translateX(-20px); }
+  to   { transform: translateX(20px); }
+}
+
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  background-image:
+    radial-gradient(circle, #1e90ff 4px, transparent 5px),
+    radial-gradient(circle, #00bfff 3px, transparent 4px),
+    radial-gradient(circle, #4169e1 5px, transparent 6px),
+    radial-gradient(circle, #87cefa 3px, transparent 4px),
+    radial-gradient(circle, #1e90ff 2px, transparent 3px);
+  background-size: 120px 120px, 170px 170px, 230px 230px, 290px 290px, 340px 340px;
+  background-position: 10px 0, 60px 40px, 30px 90px, 100px 20px, 150px 60px;
+  animation: confetti-fall 8s linear infinite;
+}
+
+@keyframes confetti-fall {
+  to {
+    background-position:
+      10px 120px,
+      60px 210px,
+      30px 320px,
+      100px 310px,
+      150px 400px;
+  }
+}
 
