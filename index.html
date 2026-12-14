@@ -39,6 +39,32 @@ Entrepreneurs and small business owners can use AI to develop branding ideas, cr
 Understanding these changes can help people make informed decisions about how they use AI in creative environments.</p>
 <p>Main Question</p>
 <p>How can people use artificial intelligence to improve creativity without replacing the originality, ideas, and skills of human creators?</p>
+<style>
+.counter { display: flex; align-items: center; gap: 16px; margin: 1.5rem 0; }
+.counter button { width: 44px; height: 44px; font-size: 24px; border: none; border-radius: 8px; background: #3b5bdb; color: #fff; cursor: pointer; }
+.counter button:hover { background: #2f4ac0; }
+.counter button:disabled { opacity: .4; cursor: not-allowed; }
+.counter output { min-width: 3ch; text-align: center; font-size: 32px; font-weight: bold; }
+</style>
+<div class="counter">
+<button id="sub" aria-label="Subtract one">−</button>
+<output id="count">0</output>
+<button id="add" aria-label="Add one">+</button>
+<button id="reset" style="width:auto;padding:0 14px;font-size:16px">Reset</button>
+</div>
+<script>
+let count = 0;
+const out = document.getElementById('count');
+const sub = document.getElementById('sub');
+function update() {
+  out.textContent = count;
+  sub.disabled = count <= 0;
+}
+document.getElementById('add').addEventListener('click', () => { count++; update(); });
+sub.addEventListener('click', () => { if (count > 0) { count--; update(); } });
+document.getElementById('reset').addEventListener('click', () => { count = 0; update(); });
+update();
+</script>
 <p><a href="https://github.com/miraclewill1234-ship-it/11ty-digit400"
    class="github-link"
    target="_blank"
