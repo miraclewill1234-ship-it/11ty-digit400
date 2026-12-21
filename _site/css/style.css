@@ -97,13 +97,14 @@ figure img {
   to   { transform: translateX(20px); }
 }
 
-
+/* ebb: Here's a patch to prevent us from getting motion sick while viewing those
+dots rolling down your site. */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: 9999;
+  z-index: -1;
   background-image:
     radial-gradient(circle, #1e90ff 4px, transparent 5px),
     radial-gradient(circle, #00bfff 3px, transparent 4px),
@@ -112,8 +113,13 @@ body::before {
     radial-gradient(circle, #1e90ff 2px, transparent 3px);
   background-size: 120px 120px, 170px 170px, 230px 230px, 290px 290px, 340px 340px;
   background-position: 10px 0, 60px 40px, 30px 90px, 100px 20px, 150px 60px;
-  animation: confetti-fall 8s linear infinite;
+  /* animation: confetti-fall 8s linear infinite;*/
+  animation: none;
 }
+@media (prefers-reduced-motion: no-preference) {
+  body::before { animation: confetti-fall 40s linear infinite; }
+}
+figure img { animation: none; }
 
 @keyframes confetti-fall {
   to {
